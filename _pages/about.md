@@ -15,11 +15,11 @@ profile:
     <div><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> <a href="https://www.linkedin.com/in/maddie-gerard/">LinkedIn</a></div>
     <div><i class="ai ai-orcid ai-fw" aria-hidden="true"></i> <a href="https://orcid.org/0009-0007-3225-2543">ORCID</a></div>
 
-# Add images under assets/img/about/ and list them here.
+# Add image files under assets/img/gallery/ and list them here.
 photos: []
-# - image: /assets/img/about/photo.jpg
-#   alt: A descriptive summary of the photo
-#   caption: Optional caption
+# - image: /assets/img/gallery/photo.jpg
+#   alt: A short description of the photo
+#   caption: The caption shown when the photo is hovered or focused
 ---
 
 I am an Undergraduate Research Assistant at the University of Texas at Austin, where I am pursuing a Bachelor of Science in Astronomy and Physics. 
@@ -33,7 +33,7 @@ In my free time, I love spending time outside, going to concerts, making music, 
   <h2 id="about-photos-heading">Photos</h2>
   <div class="about-photo-grid">
     {% for photo in page.photos %}
-    <figure class="about-photo">
+    <figure class="about-photo" tabindex="0">
       <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
       {% if photo.caption %}
       <figcaption>{{ photo.caption | escape }}</figcaption>
@@ -50,20 +50,71 @@ In my free time, I love spending time outside, going to concerts, making music, 
   }
 
   .about-photo {
+    position: relative;
+    aspect-ratio: 4 / 3;
     margin: 0;
+    overflow: hidden;
+    border-radius: 0.5rem;
   }
 
   .about-photo img {
     display: block;
     width: 100%;
-    aspect-ratio: 4 / 3;
+    height: 100%;
     object-fit: cover;
-    border-radius: 0.5rem;
+    transition: filter 180ms ease;
   }
 
   .about-photo figcaption {
-    margin-top: 0.4rem;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 2rem 0.75rem 0.75rem;
+    color: #fff;
     font-size: 0.9rem;
+    line-height: 1.3;
+    background: linear-gradient(transparent, rgb(0 0 0 / 75%));
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(0.25rem);
+    transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
+  }
+
+  .about-photo:hover img,
+  .about-photo:focus img {
+    filter: brightness(0.55);
+  }
+
+  .about-photo:hover figcaption,
+  .about-photo:focus figcaption {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .about-photo:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  @media (hover: none) {
+    .about-photo img {
+      filter: brightness(0.75);
+    }
+
+    .about-photo figcaption {
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .about-photo img,
+    .about-photo figcaption {
+      transition: none;
+    }
   }
 
   @media (max-width: 700px) {
