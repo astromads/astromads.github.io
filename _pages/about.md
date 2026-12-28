@@ -15,16 +15,16 @@ profile:
     <div><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> <a href="https://www.linkedin.com/in/maddie-gerard/">LinkedIn</a></div>
     <div><i class="ai ai-orcid ai-fw" aria-hidden="true"></i> <a href="https://orcid.org/0009-0007-3225-2543">ORCID</a></div>
 
-# Add image files under assets/img/gallery/ and list them here.
+# Add image files under assets/gallery/ and list them here.
 photos:
-# - image: /assets/img/gallery/photo.jpg
-#   alt: A short description of the photo
-#   caption: The caption shown when the photo is hovered or focused
-- image: /assets/gallery/IMG_4206.HEIC
+- image: /assets/gallery/IMG_4206.jpg
+  alt: Observing at McDonald Observatory
   caption: Observing on the 2.7m at McDonald Observatory
 - image: /assets/gallery/IMG_1460.PNG
+  alt: UT astronomy research group
   caption: UTTEX Research Group
-- image: /assets/gallery/IMG_0843.HEIC
+- image: /assets/gallery/IMG_0843.jpg
+  alt: Presenting astronomy research
   caption: Presenting at AAS 247
 ---
 
@@ -35,8 +35,7 @@ Under the mentorship of Dr. Steven Finkelstein and Dr. Sebastian Gomez, I am stu
 In my free time, I love spending time outside, going to concerts, making music, and reading sci-fi novels!
 
 {% if page.photos and page.photos.size > 0 %}
-<section class="about-photo-section" aria-labelledby="about-photos-heading">
-  <h2 id="about-photos-heading">Photos</h2>
+<section class="about-photo-section" aria-label="Photo gallery">
   <div class="about-photo-grid">
     {% for photo in page.photos %}
     <figure class="about-photo" tabindex="0">
@@ -49,6 +48,11 @@ In my free time, I love spending time outside, going to concerts, making music, 
   </div>
 </section>
 <style>
+  .about-photo-section {
+    clear: both;
+    margin: 2rem auto 0;
+  }
+
   .about-photo-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
