@@ -16,4 +16,6 @@ profile:
     <div><i class="ai ai-orcid ai-fw" aria-hidden="true"></i> <a href="https://orcid.org/0009-0007-3225-2543">ORCID</a></div>
 ---
 
-I am an Undergraduate Research Assistant at the University of Texas at Austin, where I am pursuing a Bachelor of Science in Astronomy and Physics.
+I am an Undergraduate Research Assistant at the University of Texas at Austin, where I am pursuing a Bachelor of Science in Astronomy and Physics. Under the mentorship of Dr. Steven Finkelstein and Dr. Sebastian Gomez, I am studying supernovae, host environments, dust, and high-redshift galaxies. Outside of research, I am incredibly passionate about working with young women in STEM, and I serve as a mentor for UT's Women in Natural Sciences program.
+
+In my free time, I love spending time outside, going to concerts, making music, and reading sci-fi novels!
