@@ -22,7 +22,7 @@ photos:
 #   caption: The caption shown when the photo is hovered or focused
 - image: /assets/gallery/IMG_4206.HEIC
   caption: Observing on the 2.7m at McDonald Observatory
-- image:/assets/gallery/IMG_1460.PNG
+- image: /assets/gallery/IMG_1460.PNG
   caption: UTTEX Research Group
 - image: /assets/gallery/IMG_0843.HEIC
   caption: Presenting at AAS 247
