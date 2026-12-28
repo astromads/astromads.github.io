@@ -16,7 +16,7 @@ profile:
     <div><i class="ai ai-orcid ai-fw" aria-hidden="true"></i> <a href="https://orcid.org/0009-0007-3225-2543">ORCID</a></div>
 
 # Add image files under assets/img/gallery/ and list them here.
-photos: [
+photos:
 # - image: /assets/img/gallery/photo.jpg
 #   alt: A short description of the photo
 #   caption: The caption shown when the photo is hovered or focused
@@ -26,7 +26,6 @@ photos: [
   caption: UTTEX Research Group
 - image: /assets/gallery/IMG_0843.HEIC
   caption: Presenting at AAS 247
-  ]
 ---
 
 I am an Undergraduate Research Assistant at the University of Texas at Austin, where I am pursuing a Bachelor of Science in Astronomy and Physics. 
