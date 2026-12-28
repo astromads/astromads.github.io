@@ -29,8 +29,7 @@ Under the mentorship of Dr. Steven Finkelstein and Dr. Sebastian Gomez, I am stu
 In my free time, I love spending time outside, going to concerts, making music, and reading sci-fi novels!
 
 {% if page.photos and page.photos.size > 0 %}
-<section class="about-photo-section" aria-labelledby="about-photos-heading">
-  <h2 id="about-photos-heading">Photos</h2>
+<section class="about-photo-section" aria-label="Photo gallery">
   <div class="about-photo-grid">
     {% for photo in page.photos %}
     <figure class="about-photo" tabindex="0">
@@ -43,6 +42,11 @@ In my free time, I love spending time outside, going to concerts, making music, 
   </div>
 </section>
 <style>
+  .about-photo-section {
+    clear: both;
+    margin: 2rem auto 0;
+  }
+
   .about-photo-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
