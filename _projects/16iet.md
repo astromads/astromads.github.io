@@ -4,7 +4,7 @@ description: 2016iet - An Extreme Type I SNe
 published: true
 importance: 1
 category: research
-img: /assets/img/projects/sn2016iet_magnetar_model.png
+img: /assets/img/projects/sn2016iet_blink.gif
 image_side: right
 tags:
   - Supernovae
