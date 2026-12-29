@@ -28,10 +28,22 @@ photos:
   caption: Presenting at AAS 247
 - image: /assets/gallery/IMG_0535.JPG
   alt: 2026 Student Distinction Awards
-  caption: 2026 Dean's Distinction in Research 
+  caption: 2026 Dean's Distinction in Research
+- image: /assets/gallery/IMG_7749.jpg
+  alt: Observing at the Loines Observatory
+  caption: Public Nights at the Loines Observatory
 - image: /assets/gallery/IMG_4009.PNG
   alt: GEVIP Research Group
   caption: GEVIP program 2026
+- image: /assets/gallery/IMG_0831.jpg
+  alt: Dust Attenuation Across Cosmic Time poster presentation
+  caption: UT's Undergraduate Research Forum 2026
+- image: /assets/gallery/IMG_1054.jpg
+  alt: College of Natural Science's Student Life Office 2026
+  caption: College of Natural Science's Student Life Office 2026
+- image: /assets/gallery/IMG_2033.JPG
+  alt: Presenting research to high school students
+  caption: Presenting research to high school students with WiSTEM
 ---
 
 I am an Undergraduate Research Assistant at the University of Texas at Austin, where I am pursuing a Bachelor of Science in Astronomy and Physics. 
