@@ -21,11 +21,17 @@ photos:
   alt: Observing at McDonald Observatory
   caption: Observing on the 2.7m at McDonald Observatory
 - image: /assets/gallery/IMG_1460.PNG
-  alt: UT astronomy research group
-  caption: UTTEX Research Group
+  alt: UTTEX research group
+  caption: UTTEX Research Group 2026
 - image: /assets/gallery/IMG_0843.jpg
   alt: Presenting astronomy research
   caption: Presenting at AAS 247
+- image: /assets/gallery/IMG_0535.JPG
+  alt: 2026 Student Distinction Awards
+  caption: 2026 Dean's Distinction in Research 
+- image: /assets/gallery/IMG_4009.PNG
+  alt: GEVIP Research Group
+  caption: GEVIP program 2026
 ---
 
 I am an Undergraduate Research Assistant at the University of Texas at Austin, where I am pursuing a Bachelor of Science in Astronomy and Physics. 
