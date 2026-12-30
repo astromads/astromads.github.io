@@ -1,5 +1,5 @@
 ---
-title: Exotic Supernovae - SN 2016iet
+title: SN 2016iet, Pair-Instability Candidate
 published: true
 importance: 1
 category: research
