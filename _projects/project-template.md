@@ -9,6 +9,10 @@ image_side: right
 tags:
   - sample keyword
   - another keyword
+# Optional links shown as buttons below the project.
+# links:
+#   - label: arXiv
+#     url: https://arxiv.org/abs/...
 ---
 
 ## Project overview
