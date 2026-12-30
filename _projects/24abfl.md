@@ -1,6 +1,5 @@
 ---
-title: SN 2024abfl
-description: A Low-Luminosity SN
+title: The Low-Luminosity SN 2024abfl
 published: true
 importance: 3
 category: research
