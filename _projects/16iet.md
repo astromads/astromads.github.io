@@ -1,6 +1,5 @@
 ---
-title: Exotic Supernovae: SN 2016iet
-description:
+title: Exotic Supernovae - SN 2016iet
 published: true
 importance: 1
 category: research
