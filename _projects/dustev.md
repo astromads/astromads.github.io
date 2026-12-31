@@ -4,7 +4,7 @@ description:
 published: true
 importance: 2
 category: research
-<!-- img: /assets/img/projects/spectra_animation.gif -->
+img: /assets/img/projects/dust_curves_by_redshift.png
 image_side: right
 tags:
   - Dust
