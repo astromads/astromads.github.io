@@ -11,7 +11,7 @@ horizontal: false
 # Add photos under assets/img/outreach/ and list each activity here.
 activities:
 - title: Mentorship
-  description: I have served as a mentor for UT Austin's Women in Natural Sciences program for three years. As a mentor, I have worked with astronomy, physics, math, and computer science students, preparing them for research careers by hosting advising hours, study sessions, career panels, and outreach events.
+  description: I have served as a mentor for UT Austin's [Women in Natural Sciences (WINS)](https://wins.cns.utexas.edu/) program for three years. As a mentor, I have worked with astronomy, physics, math, and computer science students, preparing them for research careers by hosting advising hours, study sessions, career panels, and outreach events.
   image: /assets/gallery/IMG_2831.jpg
 #   alt: A brief description of the photo
   caption: 2026-2027 WINS Mentees at UT's Party on the Plaza
@@ -29,6 +29,16 @@ activities:
   - Nikki Rissell (2024-2025)
   - Kate Sur (Mathematics, Current WINS Mentor, 2024-2025)
   - Maddie Wells (Astronomy & Physics, 2024-2025)
+
+- title: Student Life
+  description: I work in the College of Natural Sciences’ [Office of Student Life, Recruitment, and Special Programs](https://cns.utexas.edu/info-undergraduate-students/communities-experience/student-life), where I serve as the representative for the Department of Physics, Math, and Astronomy. A major component of my job is meeting with donors to discuss the importance of our ongoing research and encouraging them to support the college financially. I also work with local elementary schools to bring STEM events to their campuses and help host STEM Girl Day, which brings thousands of K-8 students to UT to participate in hands-on STEM activities.
+  image: /assets/gallery/IMG_8262.jpg
+  caption: Serving at the 2026 STEM Girl Day hosted by [WiSTEM](https://womeninstem.utexas.edu/)
+
+- title: Open Nights at the Loines Observatory
+  description: During my time at the Maria Mitchell Association, I led multiple public observing nights a week at the [Loines Observatory](https://www.mariamitchell.org/loines-observatory) that reached hundreds of island visitors and residents. I taught audiences about the life and work of America’s first woman astronomer, Maria Mitchell, showed visitors how to identify constellations, and operated a historic 8-inch Alvan Clark refractor and a modern 24-inch research telescope.
+  image: /assets/gallery/IMG_7600.jpg
+  caption: Sunset at the Loines Observatory
 ---
 
 {% if page.activities and page.activities.size > 0 %}
