@@ -1,0 +1,48 @@
+body {
+  text-align: justify;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-align: start;
+}
+
+.profile .more-info {
+  font-family: inherit;
+}
+
+:root {
+  --global-bg-color: #fbf8ff;
+  --global-code-bg-color: #f1eaf8;
+  --global-text-color: #292431;
+  --global-text-color-light: #655b6e;
+  --global-theme-color: #c00063;
+  --global-hover-color: #c00063;
+  --global-footer-bg-color: #e9e1f1;
+  --global-footer-text-color: #332b3d;
+  --global-footer-link-color: #c00063;
+  --global-divider-color: #e4dbea;
+  --global-card-bg-color: #ffffff;
+  --global-newsletter-bg-color: #ffffff;
+  --global-newsletter-text-color: #292431;
+}
+
+html[data-theme="dark"] {
+  --global-bg-color: #292431;
+  --global-code-bg-color: #393143;
+  --global-text-color: #f1ecf6;
+  --global-text-color-light: #c3b9ce;
+  --global-theme-color: #ff59a6;
+  --global-hover-color: #ff59a6;
+  --global-footer-bg-color: #211c29;
+  --global-footer-text-color: #e4dbea;
+  --global-footer-link-color: #ff59a6;
+  --global-divider-color: #494151;
+  --global-card-bg-color: #342e3c;
+  --global-newsletter-bg-color: #342e3c;
+  --global-newsletter-text-color: #f1ecf6;
+}
