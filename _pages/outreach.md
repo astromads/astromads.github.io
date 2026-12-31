@@ -47,7 +47,7 @@ activities:
   <article class="outreach-activity">
     <div class="outreach-activity-copy">
       <h2>{{ activity.title | escape }}</h2>
-      <p>{{ activity.description | escape }}</p>
+      {{ activity.description | markdownify }}
       {% if activity.mentees %}
       <p><strong>Students mentored:</strong></p>
       <ul>
@@ -61,7 +61,7 @@ activities:
     <figure class="outreach-activity-figure">
       <img src="{{ activity.image | relative_url }}" alt="{{ activity.alt | default: activity.title | escape }}" loading="lazy" decoding="async">
       {% if activity.caption %}
-      <figcaption>{{ activity.caption | escape }}</figcaption>
+      <figcaption>{{ activity.caption | markdownify }}</figcaption>
       {% endif %}
     </figure>
     {% endif %}
@@ -109,6 +109,10 @@ activities:
   .outreach-activity-figure figcaption {
     margin-top: 0.4rem;
     font-size: 0.9rem;
+  }
+
+  .outreach-activity-figure figcaption p {
+    margin: 0;
   }
 
   .outreach-activity:nth-child(even) .outreach-activity-figure {
