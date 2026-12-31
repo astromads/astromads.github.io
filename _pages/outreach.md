@@ -9,11 +9,10 @@ display_categories: [work, fun]
 horizontal: false
 
 # Add photos under assets/img/outreach/ and list each activity here.
-activities: []
-# - title: Activity title
-#   description: A short description of the activity.
-#   image: /assets/img/outreach/activity-photo.jpg
-#   alt: A brief description of the photo
+activities:
+- title: Mentorship
+  description: I have served as a mentor for UT Austin's Women in Natural Sciences program for three years. As a mentor, I have worked with astronomy, physics, math, and computer science students, preparing them for research careers by hosting advising hours, study sessions, career panels, and outreach events.
+  image: /assets/img/outreach/activity-photo.jpg
 ---
 
 {% if page.activities and page.activities.size > 0 %}
