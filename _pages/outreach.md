@@ -13,6 +13,10 @@ activities:
 - title: Mentorship
   description: I have served as a mentor for UT Austin's Women in Natural Sciences program for three years. As a mentor, I have worked with astronomy, physics, math, and computer science students, preparing them for research careers by hosting advising hours, study sessions, career panels, and outreach events.
   image: /assets/img/outreach/activity-photo.jpg
+#   alt: A brief description of the photo
+#   caption: A regular caption displayed below the photo
+#   mentees:
+#     - "Student name (year)"
 ---
 
 {% if page.activities and page.activities.size > 0 %}
@@ -22,9 +26,22 @@ activities:
     <div class="outreach-activity-copy">
       <h2>{{ activity.title | escape }}</h2>
       <p>{{ activity.description | escape }}</p>
+      {% if activity.mentees %}
+      <p><strong>Students mentored:</strong></p>
+      <ul>
+        {% for mentee in activity.mentees %}
+        <li>{{ mentee | escape }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
     </div>
     {% if activity.image %}
-    <img class="outreach-activity-image" src="{{ activity.image | relative_url }}" alt="{{ activity.alt | default: activity.title | escape }}" loading="lazy" decoding="async">
+    <figure class="outreach-activity-figure">
+      <img src="{{ activity.image | relative_url }}" alt="{{ activity.alt | default: activity.title | escape }}" loading="lazy" decoding="async">
+      {% if activity.caption %}
+      <figcaption>{{ activity.caption | escape }}</figcaption>
+      {% endif %}
+    </figure>
     {% endif %}
   </article>
   {% endfor %}
@@ -52,16 +69,27 @@ activities:
     margin-top: 0;
   }
 
-  .outreach-activity-image {
+  .outreach-activity-figure {
     flex: 0 1 18rem;
     width: 100%;
     max-width: 18rem;
+    margin: 0;
+  }
+
+  .outreach-activity-figure img {
+    display: block;
+    width: 100%;
     height: auto;
     object-fit: cover;
     border-radius: 0.5rem;
   }
 
-  .outreach-activity:nth-child(even) .outreach-activity-image {
+  .outreach-activity-figure figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.9rem;
+  }
+
+  .outreach-activity:nth-child(even) .outreach-activity-figure {
     order: -1;
   }
 
@@ -71,7 +99,7 @@ activities:
       gap: 0.75rem;
     }
 
-    .outreach-activity-image {
+    .outreach-activity-figure {
       flex: none;
       max-width: 100%;
     }
