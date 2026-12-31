@@ -12,11 +12,23 @@ horizontal: false
 activities:
 - title: Mentorship
   description: I have served as a mentor for UT Austin's Women in Natural Sciences program for three years. As a mentor, I have worked with astronomy, physics, math, and computer science students, preparing them for research careers by hosting advising hours, study sessions, career panels, and outreach events.
-  image: /assets/img/outreach/activity-photo.jpg
+  image: /assets/gallery/IMG_2831.jpg
 #   alt: A brief description of the photo
-#   caption: A regular caption displayed below the photo
-#   mentees:
-#     - "Student name (year)"
+  caption: 2026-2027 WINS Mentees at UT's Party on the Plaza
+  mentees:
+  - Hannah Gordon (Computer Science, 2026-2027)
+  - Iris Kim (Physics, 2026-2027)
+  - Mansi Patel (Computer Science, 2026-2027)
+  - Sydney Parlevliet (Astronomy & Physics, 2026-2027)
+  - Taarika Udayakumaran (Computer Science, 2026-2027)
+  - Akshara Bommi Reddy (Astronomy & Physics, 2025-2026)
+  - Sri Vidya Komaragiri (Computer Science & Physics, 2025-2026)
+  - Medha Shah (Astronomy & Physics, 2025-2026)
+  - Amy Choi (Mathematics, 2024-2025)
+  - Jordis Magness (2024-2025)
+  - Nikki Rissell (2024-2025)
+  - Kate Sur (Mathematics, Current WINS Mentor, 2024-2025)
+  - Maddie Wells (Astronomy & Physics, 2024-2025)
 ---
 
 {% if page.activities and page.activities.size > 0 %}
